@@ -16,7 +16,7 @@ I started by creating the folders needed for my operating system. I separated th
 
 **Screenshot 1 – Project folder structure**
 
-`screenshots/W2T1-structure.png`
+![alt text](screenshots/W2T1-structure.png)
 
 ## Program 2 – Assembly Bootloader
 
@@ -34,7 +34,7 @@ This puts the value `0xCAFEBABE` into the EAX register.
 
 **Screenshot 2 – Assembly loader code**
 
-`screenshots/W2T1-loader-code.png`
+![alt text](screenshots/W2T1-loader-code.png)
 
 ## Program 3 – Linker Script
 
@@ -44,7 +44,7 @@ I created a linker script to control where the different parts of the operating 
 
 **Screenshot 3 – Linker code**
 
-`screenshots/W2T1-linker-code.png`
+![alt text](screenshots/W2T1-linker-code.png)
 
 ## Program 4 – GRUB Configuration
 
@@ -54,7 +54,7 @@ I created the GRUB configuration file so that the bootloader knows where to find
 
 **Screenshot 4 – GRUB configuration**
 
-`screenshots/W2T1-grub-config.png`
+![alt text](screenshots/W2T1-grub-config.png)
 
 ## Program 5 – Makefile
 
